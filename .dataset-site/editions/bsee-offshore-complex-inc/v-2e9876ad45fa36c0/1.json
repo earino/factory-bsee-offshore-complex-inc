@@ -1,0 +1,319 @@
+{
+  "artifact_version": "b28a86a7321c8ab616debb018b50a5884de01118bdf7a83c950f4228e97ecbce",
+  "assets": {
+    "LICENSE-EVIDENCE.json": {
+      "bytes": 654,
+      "download": "https://github.com/earino/factory-bsee-offshore-complex-inc/releases/download/v-2e9876ad45fa36c0/LICENSE-EVIDENCE.json",
+      "hf_path": "LICENSE-EVIDENCE.json",
+      "sha256": "23f7a8c7b54de315a940b4293ea474a4fa3f5a573201311e44e5f3e917c182ee"
+    },
+    "LICENSE.md": {
+      "bytes": 1015,
+      "download": "https://github.com/earino/factory-bsee-offshore-complex-inc/releases/download/v-2e9876ad45fa36c0/LICENSE.md",
+      "hf_path": "LICENSE.md",
+      "sha256": "11b6320017319ef3a1754cbc3dbd70c2b66bdece5207633dd8316ddae71eb6cb"
+    },
+    "README.md": {
+      "bytes": 5973,
+      "download": "https://github.com/earino/factory-bsee-offshore-complex-inc/releases/download/v-2e9876ad45fa36c0/README.md",
+      "hf_path": "README.md",
+      "sha256": "2d493e1910a12ea0d3ebbbc45550c9a96fe25b0ad7a17e3930504c49ffc3df66"
+    },
+    "SOURCES.json": {
+      "bytes": 1147,
+      "download": "https://github.com/earino/factory-bsee-offshore-complex-inc/releases/download/v-2e9876ad45fa36c0/SOURCES.json",
+      "hf_path": "SOURCES.json",
+      "sha256": "ce95646b6d1a060cfbaf7ee2f84d203229369c5096d61a97f07e05e8953cd3a8"
+    },
+    "evaluation.json": {
+      "bytes": 3050,
+      "download": "https://github.com/earino/factory-bsee-offshore-complex-inc/releases/download/v-2e9876ad45fa36c0/evaluation.json",
+      "hf_path": "evaluation.json",
+      "sha256": "7c0bf9332bbe10bf519b432ce4dcc0d21bf43b420e86c29e20e86b215f6f29fe"
+    },
+    "extract__meta.json": {
+      "bytes": 1614,
+      "download": "https://github.com/earino/factory-bsee-offshore-complex-inc/releases/download/v-2e9876ad45fa36c0/extract__meta.json",
+      "hf_path": "extract/meta.json",
+      "sha256": "564d8447735a9579fbfbe723ac933f3277f267bbddcc43d6f80739c76c451f3f"
+    },
+    "extract__private__holdout.csv": {
+      "bytes": 37533,
+      "download": "https://github.com/earino/factory-bsee-offshore-complex-inc/releases/download/v-2e9876ad45fa36c0/extract__private__holdout.csv",
+      "hf_path": "extract/private/holdout.csv",
+      "sha256": "fe1b776de3534968e86fc228dfc1c8c2fbd73942cd81538ab7a029c7ac30a0fe"
+    },
+    "extract__public__eval.csv": {
+      "bytes": 48252,
+      "download": "https://github.com/earino/factory-bsee-offshore-complex-inc/releases/download/v-2e9876ad45fa36c0/extract__public__eval.csv",
+      "hf_path": "extract/public/eval.csv",
+      "sha256": "7136bed546111573532f538426940c536dbde3009c7c9d55d9055be39867362b"
+    },
+    "extract__public__train.csv": {
+      "bytes": 101946,
+      "download": "https://github.com/earino/factory-bsee-offshore-complex-inc/releases/download/v-2e9876ad45fa36c0/extract__public__train.csv",
+      "hf_path": "extract/public/train.csv",
+      "sha256": "98b7a31bb72c8c552a056ab47ad8ee0d80f171d76a280c68f9385d17e0aa4afb"
+    },
+    "extract__quality.json": {
+      "bytes": 23223,
+      "download": "https://github.com/earino/factory-bsee-offshore-complex-inc/releases/download/v-2e9876ad45fa36c0/extract__quality.json",
+      "hf_path": "extract/quality.json",
+      "sha256": "195e93c762e91c43f754092d369252142f5b9a2a5353820a2f2aec483081f1aa"
+    },
+    "get_dataset.py": {
+      "bytes": 3680,
+      "download": "https://github.com/earino/factory-bsee-offshore-complex-inc/releases/download/v-2e9876ad45fa36c0/get_dataset.py",
+      "hf_path": "get_dataset.py",
+      "sha256": "fad89222d50f9d9709225c34909be74c591df409c08b8b5951eba9d3cadfdd48"
+    },
+    "qualification.json": {
+      "bytes": 19912,
+      "download": "https://github.com/earino/factory-bsee-offshore-complex-inc/releases/download/v-2e9876ad45fa36c0/qualification.json",
+      "hf_path": "qualification.json",
+      "sha256": "2fc36980b34b716f1adb5bdd4902872eaf0a08fb93fe2441a24203fcd829929d"
+    },
+    "reproduction__LICENSE-CC0-1.0.txt": {
+      "bytes": 7048,
+      "download": "https://github.com/earino/factory-bsee-offshore-complex-inc/releases/download/v-2e9876ad45fa36c0/reproduction__LICENSE-CC0-1.0.txt",
+      "hf_path": "reproduction/LICENSE-CC0-1.0.txt",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    },
+    "reproduction__LICENSE-MIT.txt": {
+      "bytes": 1124,
+      "download": "https://github.com/earino/factory-bsee-offshore-complex-inc/releases/download/v-2e9876ad45fa36c0/reproduction__LICENSE-MIT.txt",
+      "hf_path": "reproduction/LICENSE-MIT.txt",
+      "sha256": "56b932ff064e5da113ae10175c8546325f64f26e1ece71683ffcbf8b2304fe1c"
+    },
+    "reproduction__artifact_scrub.py": {
+      "bytes": 11369,
+      "download": "https://github.com/earino/factory-bsee-offshore-complex-inc/releases/download/v-2e9876ad45fa36c0/reproduction__artifact_scrub.py",
+      "hf_path": "reproduction/artifact_scrub.py",
+      "sha256": "8c663253e691a7b8751f9c853b40a3752a833360caafb1ea8e8f534e64af4b68"
+    },
+    "reproduction__build.py": {
+      "bytes": 31516,
+      "download": "https://github.com/earino/factory-bsee-offshore-complex-inc/releases/download/v-2e9876ad45fa36c0/reproduction__build.py",
+      "hf_path": "reproduction/build.py",
+      "sha256": "c04d6c182d3915bfec74ed64b86e575b96059cd78f39cfa59036c041b4da01e0"
+    },
+    "reproduction__construction.json": {
+      "bytes": 22913,
+      "download": "https://github.com/earino/factory-bsee-offshore-complex-inc/releases/download/v-2e9876ad45fa36c0/reproduction__construction.json",
+      "hf_path": "reproduction/construction.json",
+      "sha256": "7c40fa82a7edee715cda30406e23d1d4d8b99dcc4725e1f63105ae7122f105d4"
+    },
+    "reproduction__dataset_package.py": {
+      "bytes": 7927,
+      "download": "https://github.com/earino/factory-bsee-offshore-complex-inc/releases/download/v-2e9876ad45fa36c0/reproduction__dataset_package.py",
+      "hf_path": "reproduction/dataset_package.py",
+      "sha256": "c2364defe58dcc99322be59a1bb04894ce00e823ce37afeb37bc31012f744327"
+    },
+    "reproduction__dataset_run.py": {
+      "bytes": 12381,
+      "download": "https://github.com/earino/factory-bsee-offshore-complex-inc/releases/download/v-2e9876ad45fa36c0/reproduction__dataset_run.py",
+      "hf_path": "reproduction/dataset_run.py",
+      "sha256": "8085fae14d6e93b852e692e18c1ef72113a3601f48f78901b6d1ae6db278de57"
+    },
+    "reproduction__get_dataset.py": {
+      "bytes": 3680,
+      "download": "https://github.com/earino/factory-bsee-offshore-complex-inc/releases/download/v-2e9876ad45fa36c0/reproduction__get_dataset.py",
+      "hf_path": "reproduction/get_dataset.py",
+      "sha256": "fad89222d50f9d9709225c34909be74c591df409c08b8b5951eba9d3cadfdd48"
+    },
+    "reproduction__leakage_battery.py": {
+      "bytes": 17379,
+      "download": "https://github.com/earino/factory-bsee-offshore-complex-inc/releases/download/v-2e9876ad45fa36c0/reproduction__leakage_battery.py",
+      "hf_path": "reproduction/leakage_battery.py",
+      "sha256": "adbf7ee0aca0012b78cc1f1e4aeb968a23717cae30f66a02e080215e75f830e3"
+    },
+    "reproduction__provenance.json": {
+      "bytes": 573,
+      "download": "https://github.com/earino/factory-bsee-offshore-complex-inc/releases/download/v-2e9876ad45fa36c0/reproduction__provenance.json",
+      "hf_path": "reproduction/provenance.json",
+      "sha256": "01c9162b6b79586b64c15d6385b33f92573c53544348e4c367184effdb0fffb0"
+    },
+    "reproduction__qualify_dataset.py": {
+      "bytes": 66067,
+      "download": "https://github.com/earino/factory-bsee-offshore-complex-inc/releases/download/v-2e9876ad45fa36c0/reproduction__qualify_dataset.py",
+      "hf_path": "reproduction/qualify_dataset.py",
+      "sha256": "bff6d43d0904182e2612c32bab702e41addbf389904a236c209e78be39e37a6b"
+    },
+    "reproduction__recovery_recipes.py": {
+      "bytes": 17609,
+      "download": "https://github.com/earino/factory-bsee-offshore-complex-inc/releases/download/v-2e9876ad45fa36c0/reproduction__recovery_recipes.py",
+      "hf_path": "reproduction/recovery_recipes.py",
+      "sha256": "f64c542fcda232169c95ace17421b45275194b934938c0ea4c9b68e6f844ad0e"
+    },
+    "reproduction__requirements.txt": {
+      "bytes": 160,
+      "download": "https://github.com/earino/factory-bsee-offshore-complex-inc/releases/download/v-2e9876ad45fa36c0/reproduction__requirements.txt",
+      "hf_path": "reproduction/requirements.txt",
+      "sha256": "5c72f3268174d20364624f76680e189c408a05dba2e7b8cfe12d077b3865e7f0"
+    },
+    "reproduction__source.json": {
+      "bytes": 17401,
+      "download": "https://github.com/earino/factory-bsee-offshore-complex-inc/releases/download/v-2e9876ad45fa36c0/reproduction__source.json",
+      "hf_path": "reproduction/source.json",
+      "sha256": "104acdf38b3f99b5031acc59f07cd04968b0a86f4ce65dd8722a6eb72e2f94b9"
+    },
+    "reproduction__source_io.py": {
+      "bytes": 5607,
+      "download": "https://github.com/earino/factory-bsee-offshore-complex-inc/releases/download/v-2e9876ad45fa36c0/reproduction__source_io.py",
+      "hf_path": "reproduction/source_io.py",
+      "sha256": "0c60eed4968cd342148efbaac7e4fa98f00708d8e6c14c0929928687b9af1ea3"
+    },
+    "reproduction__train.py": {
+      "bytes": 2500,
+      "download": "https://github.com/earino/factory-bsee-offshore-complex-inc/releases/download/v-2e9876ad45fa36c0/reproduction__train.py",
+      "hf_path": "reproduction/train.py",
+      "sha256": "a3c6bcf13735bc85c52129ded68f839090dffdc266ebc3810dc61b2e6ea5e7e8"
+    },
+    "reproduction__validate.py": {
+      "bytes": 1277,
+      "download": "https://github.com/earino/factory-bsee-offshore-complex-inc/releases/download/v-2e9876ad45fa36c0/reproduction__validate.py",
+      "hf_path": "reproduction/validate.py",
+      "sha256": "b597e7f84fed614e64b4a86fbecbd6ec0145916a24d0d221a796586976418e7b"
+    },
+    "reproduction__validate.sh": {
+      "bytes": 482,
+      "download": "https://github.com/earino/factory-bsee-offshore-complex-inc/releases/download/v-2e9876ad45fa36c0/reproduction__validate.sh",
+      "hf_path": "reproduction/validate.sh",
+      "sha256": "3f06ca48f11c2e05d331b4d8394284925de660c1d4b086d2f8243959e83b7e6d"
+    },
+    "source-checks.json": {
+      "bytes": 13888,
+      "download": "https://github.com/earino/factory-bsee-offshore-complex-inc/releases/download/v-2e9876ad45fa36c0/source-checks.json",
+      "hf_path": "source-checks.json",
+      "sha256": "729d0de835b466e8c3ef99d746e418977ee2e2f88502f5d419a099fe2f3697aa"
+    },
+    "source-snapshot.tar.gz": {
+      "bytes": 6889907,
+      "download": "https://github.com/earino/factory-bsee-offshore-complex-inc/releases/download/v-2e9876ad45fa36c0/source-snapshot.tar.gz",
+      "hf_path": "source-snapshot.tar.gz",
+      "sha256": "431a79cabb6269130a1d847d2bfa74080bfcc02e6e8c21dd4bad251d32574a40"
+    },
+    "verify_dataset.py": {
+      "bytes": 1276,
+      "download": "https://github.com/earino/factory-bsee-offshore-complex-inc/releases/download/v-2e9876ad45fa36c0/verify_dataset.py",
+      "hf_path": "verify_dataset.py",
+      "sha256": "f4a4bb7f565cdbd075c520621f881876b491eaed91a5e6e70afb31e4753f9834"
+    }
+  },
+  "baseline": {
+    "metrics": {
+      "Validation calendar_identity auc": 0.5,
+      "Validation calendar_identity brier": 0.20348371033674853,
+      "Validation full_model auc": 0.6725867593775523,
+      "Validation full_model brier": 0.1945602174994846,
+      "Validation majority_prior auc": 0.5,
+      "Validation majority_prior brier": 0.20348371033674853,
+      "Validation persistence auc": 0.6283850294259326,
+      "Validation persistence brier": 0.2421124828532236
+    },
+    "scope": "Existing unmodified runner baseline on public validation only; no holdout scoring"
+  },
+  "configs": [],
+  "dataset": "bsee-offshore-complex-inc",
+  "documents": [
+    [
+      "README.md",
+      "Loading and reproduction"
+    ],
+    [
+      "evaluation.json",
+      "Measured baseline"
+    ],
+    [
+      "LICENSE.md",
+      "Licence and attribution"
+    ]
+  ],
+  "domain": "U.S. Bureau of Safety and Environmental Enforcement (BSEE), U.S. Department of the Interior",
+  "evaluation_use": "retrospective_research",
+  "github_repository": "earino/factory-bsee-offshore-complex-inc",
+  "hf_repository": "earino/factory-bsee-offshore-complex-inc",
+  "licenses": {
+    "attribution": "U.S. Bureau of Safety and Environmental Enforcement (BSEE), U.S. Department of the Interior. Use of appropriate byline/photo/image credit is requested.",
+    "citation": "",
+    "code": "MIT",
+    "compilation_scope": "Our additional compilation rights only; upstream terms remain in force.",
+    "data_compilation": "CC0-1.0",
+    "source_data": "U.S. Government public information; not subject to copyright under 17 U.S.C. § 105"
+  },
+  "limitations": [
+    "The extract is a current-vintage snapshot last updated 2026-11-29; platform attributes and flags such as MAJ_STRUC_FLAG, MANNED_24_HR_FL, HELPADORT and company name may reflect post-decision changes. This is retrospective research, not proof of historical operational availability.",
+    "INCs are enforcement events conditioned on BSEE inspection scheduling, and the published data contains no zero-INC inspection records, so the label mixes violation risk with inspection exposure.",
+    "The platform INCS field excludes rescinded INCs, but the documented INC field list has no rescission flag, so the raw INC file may include citations later rescinded.",
+    "Removal dates and the current INCS total are excluded from the features; using either would leak survival or the label. Removal dates are used only to test presence at the decision instant.",
+    "Company and operator identifiers are deliberately excluded from the features because they are current-vintage and entity-linked; pooling operator history across rows would let later cohorts absorb earlier cohorts' labels.",
+    "Complex-level attribution cannot recover INCs recorded against a lease or pipeline segment without a complex identifier.",
+    "Structures removed before their assigned cohort instant are excluded, which introduces survivorship relative to the full historical platform population.",
+    "Enforcement policy and inspection intensity changed after the 2010 Deepwater Horizon spill; the chronological split tests drift but the base rate is not stationary.",
+    "BSEE's disclaimer states the database derives from documents submitted by oil companies; the reuse claim covers BSEE's published tables and federally authored INC records, not any underlying proprietary operator submission.",
+    "Scope is the U.S. federal Outer Continental Shelf and state-lease structures in this table; no foreign or non-BSEE-regulated facilities are covered.",
+    "Current-vintage snapshot; platform attributes, flags and district assignments may reflect post-decision changes, and no full-row historical availability ledger is available.",
+    "The decision day inside the cohort year is a deterministic salted CRC32 offset chosen before any outcome is inspected; it is a construction device to avoid single-day cohort clustering, not a BSEE publication or event date.",
+    "INCs are conditioned on BSEE inspection scheduling; the published INC extract contains no zero-INC inspection records, so labels mix violation risk with inspection exposure.",
+    "The platform INCS total excludes rescinded citations, but the raw INC extract has no documented rescission flag and may include later-rescinded records.",
+    "Removal dates and lifetime INCS totals are not features; removal dates are used only to test presence at the decision instant, which conditions the retained population on survival to that instant.",
+    "Enforcement policy and inspection intensity changed after the 2010 Deepwater Horizon spill; chronological splits test drift but base rates are not stationary.",
+    "Company and operator identifiers are excluded because they are current-vintage and entity-linked.",
+    "Scope is U.S. federal Outer Continental Shelf and state-lease structures in the BSEE platform table; no foreign or non-BSEE facilities are covered.",
+    "The 365-day label windows from the latest assigned day all close well before the 2026-11-29 snapshot, but source coverage of late-period INCs is assumed rather than measured.",
+    "No uncertainty interval; observed differences do not establish universal headroom"
+  ],
+  "post": {
+    "paragraphs": [
+      "Will a U.S. offshore oil and gas complex be cited for at least one Incident of Non-Compliance (INC) in the 12 months after a fixed decision date?",
+      "Population: One row per complex in the BSEE Platform Structures extract whose frozen CRC32 hash assigns it to cohort year 2011-2021 and to a day offset 0-364 within that year, and that has at least one platform structure with non-null STRUCTURE_NUMBER and WATER_DEPTH, INSTALL_DATE on or before 00:00 UTC on the assigned day, and REMOVAL_DATE null or on or after that instant. Complexes with no present platform structure at their assigned instant are excluded, not reassigned; each complex contributes at most once.",
+      "Target: 1 if any INC record whose ID_NUMBER equals the complex's COMPLEX_ID_NUM has INC_ISSUE_DATE on or after the decision instant and before decision instant + 365 days; 0 otherwise.",
+      "Prediction time: 00:00 UTC on the hash-assigned calendar day within the complex's cohort year (1 January plus a salted CRC32-derived 0-364 day offset); only records dated strictly before that instant are used for features.",
+      "Splits: Frozen chronological boundaries on the decision instant: train = cohort years 2011-2015, eval = 2016-2018, holdout = 2019-2021. Cohort membership is fixed before outcomes are inspected by year = 2011 + (zlib.crc32(str(COMPLEX_ID_NUM).encode()) % 11). Each complex appears once and every feature uses only records dated before its decision instant, so no embargo or gap is required.",
+      "Outcome horizon: 365 days from the decision instant.",
+      "Inputs: water_depth_ft: Maximum WATER_DEPTH in feet among platform structures present at the decision instant; missing when no present platform depth is parseable.; age_years_oldest: Years from the earliest INSTALL_DATE among present structures to decision_date, using 365.25 days per year.; n_structures_present: Count of distinct STRUCTURE_NUMBER values among platform structures present at decision_date.; struc_type_codes: Sorted distinct STRUC_TYPE_CODE values for present structures joined by a vertical bar; missing if none.; area_code: Lexicographically first non-empty AREA_CODE among present structures.; district_code: Lexicographically first non-empty DISTRICT_CODE among present structures.; latitude_longitude: Centroid of present-structure LATITUDE and LONGITUDE values formatted as latitude,longitude with six decimal places; missing if either coordinate is unavailable.; prior_inc_12m: Count of INC records for the complex with INC_ISSUE_DATE in the 365 days before decision_date.; prior_inc_36m: Count of INC records for the complex with INC_ISSUE_DATE in the 1095 days before decision_date.; prior_inc_total: Count of all INC records for the complex with INC_ISSUE_DATE strictly before decision_date.; days_since_last_inc: Days from the latest pre-decision INC_ISSUE_DATE to decision_date, capped at 3650; 3650 when no prior INC is recorded.; major_structure_flag: 1 if any present structure has MAJ_STRUC_FLAG equal to Y, 0 if flags are present but none are Y, missing if no flag is parseable.; manned_24h_flag: 1 if any present structure has MANNED_24_HR_FL equal to Y, 0 if flags are present but none are Y, missing if no flag is parseable."
+    ],
+    "title": "Bsee Offshore Complex Inc"
+  },
+  "publication_commits": {
+    "github": "df1166c30b89b946f33ce903d6dae27160192303",
+    "huggingface": "455723ab1d9808087e8ec7cadabc04af1678df44"
+  },
+  "qualification": {
+    "gate_version": "1.6.1",
+    "result": "PASSED"
+  },
+  "record_sha256": "6aaf9908e9aec929750bc423a9ada0d8df0d254aa085613d76871cb7537bb344",
+  "release_date": "2026-12-04",
+  "release_schema": "factory-1",
+  "release_tag": "v-2e9876ad45fa36c0",
+  "schema_version": 1,
+  "site_revision": 1,
+  "source": {
+    "name": "U.S. Bureau of Safety and Environmental Enforcement (BSEE), U.S. Department of the Interior",
+    "url": "https://www.data.bsee.gov/Platform/PlatformStructures/FieldDefinitions.aspx"
+  },
+  "splits": {
+    "eval": {
+      "rows": 492
+    },
+    "holdout": {
+      "rows": 381
+    },
+    "train": {
+      "rows": 1045
+    }
+  },
+  "summary": "Will a U.S. offshore oil and gas complex be cited for at least one Incident of Non-Compliance (INC) in the 12 months after a fixed decision date?",
+  "task_type": "binary-classification",
+  "title": "Bsee Offshore Complex Inc",
+  "urls": {
+    "catalog": "https://earino.github.io/dataset-factory-site/",
+    "github": "https://github.com/earino/factory-bsee-offshore-complex-inc",
+    "github_release": "https://github.com/earino/factory-bsee-offshore-complex-inc/releases/tag/v-2e9876ad45fa36c0",
+    "huggingface": "https://huggingface.co/datasets/earino/factory-bsee-offshore-complex-inc",
+    "huggingface_version": "https://huggingface.co/datasets/earino/factory-bsee-offshore-complex-inc/tree/v-2e9876ad45fa36c0",
+    "version": "https://earino.github.io/factory-bsee-offshore-complex-inc/versions/v-2e9876ad45fa36c0/",
+    "website": "https://earino.github.io/factory-bsee-offshore-complex-inc/"
+  }
+}

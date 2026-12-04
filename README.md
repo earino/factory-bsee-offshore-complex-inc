@@ -15,6 +15,14 @@ configs:
     path: extract/private/holdout.csv
 ---
 
+<!-- dataset-factory:links -->
+**Dataset Factory · v-2e9876ad45fa36c0**
+
+[Dataset website](https://earino.github.io/factory-bsee-offshore-complex-inc/versions/v-2e9876ad45fa36c0/) · [GitHub release](https://github.com/earino/factory-bsee-offshore-complex-inc/releases/tag/v-2e9876ad45fa36c0) · [Hugging Face](https://huggingface.co/datasets/earino/factory-bsee-offshore-complex-inc/tree/v-2e9876ad45fa36c0) · [Catalogue](https://earino.github.io/dataset-factory-site/)
+
+Artifact: b28a86a7321c8ab616debb018b50a5884de01118bdf7a83c950f4228e97ecbce
+<!-- /dataset-factory:links -->
+
 # Will a U.S. offshore oil and gas complex be cited for a compliance violation in the next 12 months? Forward prediction from BSEE platform and enforcement records
 
 Will a U.S. offshore oil and gas complex be cited for at least one Incident of Non-Compliance (INC) in the 12 months after a fixed decision date?
