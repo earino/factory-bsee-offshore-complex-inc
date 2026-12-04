@@ -1,0 +1,127 @@
+{
+  "checks": [
+    {
+      "check": "Publisher ZIP archives are present and readable",
+      "observed": "platform bytes 1779484; INC bytes 5083123",
+      "expected": "two nonempty valid ZIP archives",
+      "passed": true
+    },
+    {
+      "check": "Platform Structures member was selected by field evidence rather than by size",
+      "observed": "selected member PlatStrucRawData/mv_platstruc_structures.txt; archive members ['PlatStrucRawData/mv_platstruc_authorityhist.txt', 'PlatStrucRawData/mv_platstruc_cgrefcodes.txt', 'PlatStrucRawData/mv_platstruc_inccount.txt', 'PlatStrucRawData/mv_platstruc_leases.txt', 'PlatStrucRawData/mv_platstruc_platformincs.txt', 'PlatStrucRawData/mv_platstruc_removaldisp.txt', 'PlatStrucRawData/mv_platstruc_rightofways.txt', 'PlatStrucRawData/mv_platstruc_ruers.txt', 'PlatStrucRawData/mv_platstruc_structures.txt']; rows 7091; resolved headers ['AREA_CODE', 'BLOCK_NUMBER', 'FIELD_NAME_CODE', 'STRUCTURE_NAME', 'STRUCTURE_NUMBER', 'STRUC_TYPE_CODE', 'BUS_ASC_NAME', 'COMPLEX_ID_NUM', 'MAJ_STRUC_FLAG', 'INSTALL_DATE', 'REMOVAL_DATE', 'DISTRICT_CODE', 'HELIPORT_FLAG', 'LEASE_NUMBER', 'WATER_DEPTH', 'LATITUDE', 'LONGITUDE', 'NAD_YEAR_CD', 'PROJ_CODE', 'PTFRM_X_LOCATION', 'PTFRM_Y_LOCATION', 'SURF_N_S_DIST', 'SURF_N_S_CODE', 'SURF_E_W_DIST', 'SURF_E_W_CODE', 'ATTENDED_8_HR_FL', 'MANNED_24_HR_FL', 'STE_CLRNCE_DATE']",
+      "expected": "a delimited member exposing every required platform logical field, listed in the member scan [{'member': 'PlatStrucRawData/mv_platstruc_authorityhist.txt', 'required_matched': 2, 'required_total': 12, 'missing': ['STRUC_TYPE_CODE', 'INSTALL_DATE', 'REMOVAL_DATE', 'WATER_DEPTH', 'AREA_CODE', 'DISTRICT_CODE', 'LATITUDE', 'LONGITUDE', 'MAJ_STRUC_FLAG', 'MANNED_24_HR_FL'], 'headers': ['COMPLEX_ID_NUM', 'STRUCTURE_NUMBER', 'PLTFRM_ATH_TYPE', 'SURF_LEASE_NUM', 'SN_ROW_FK', 'SN_RUE_FK', 'STATE_LEASE_NUM']}, {'member': 'PlatStrucRawData/mv_platstruc_cgrefcodes.txt', 'required_matched': 0, 'required_total': 12, 'missing': ['COMPLEX_ID_NUM', 'STRUCTURE_NUMBER', 'STRUC_TYPE_CODE', 'INSTALL_DATE', 'REMOVAL_DATE', 'WATER_DEPTH', 'AREA_CODE', 'DISTRICT_CODE', 'LATITUDE', 'LONGITUDE', 'MAJ_STRUC_FLAG', 'MANNED_24_HR_FL'], 'headers': ['RV_LOW_VALUE', 'RV_ABBREVIATION']}, {'member': 'PlatStrucRawData/mv_platstruc_inccount.txt', 'required_matched': 2, 'required_total': 12, 'missing': ['STRUC_TYPE_CODE', 'INSTALL_DATE', 'REMOVAL_DATE', 'WATER_DEPTH', 'AREA_CODE', 'DISTRICT_CODE', 'LATITUDE', 'LONGITUDE', 'MAJ_STRUC_FLAG', 'MANNED_24_HR_FL'], 'headers': ['ID_NUMBER', 'STRUCTURE_NUMBER', 'INC_COUNT']}, {'member': 'PlatStrucRawData/mv_platstruc_leases.txt', 'required_matched': 0, 'required_total': 12, 'missing': ['COMPLEX_ID_NUM', 'STRUCTURE_NUMBER', 'STRUC_TYPE_CODE', 'INSTALL_DATE', 'REMOVAL_DATE', 'WATER_DEPTH', 'AREA_CODE', 'DISTRICT_CODE', 'LATITUDE', 'LONGITUDE', 'MAJ_STRUC_FLAG', 'MANNED_24_HR_FL'], 'headers': ['LEASE_NUMBER', 'LEASE_STATUS_CD']}, {'member': 'PlatStrucRawData/mv_platstruc_platformincs.txt', 'required_matched': 2, 'required_total': 12, 'missing': ['STRUC_TYPE_CODE', 'INSTALL_DATE', 'REMOVAL_DATE', 'WATER_DEPTH', 'AREA_CODE', 'DISTRICT_CODE', 'LATITUDE', 'LONGITUDE', 'MAJ_STRUC_FLAG', 'MANNED_24_HR_FL'], 'headers': ['ID_NUMBER', 'INC_NUMBER', 'INC_ENFRC_CODE', 'STRUCTURE_NUMBER', 'STRUCTURE_NAME', 'MMS_COMPANY_NUM', 'COMPANY_NAME', 'INC_ISSUE_DATE', 'INSP_DATE']}, {'member': 'PlatStrucRawData/mv_platstruc_removaldisp.txt', 'required_matched': 2, 'required_total': 12, 'missing': ['STRUC_TYPE_CODE', 'INSTALL_DATE', 'REMOVAL_DATE', 'WATER_DEPTH', 'AREA_CODE', 'DISTRICT_CODE', 'LATITUDE', 'LONGITUDE', 'MAJ_STRUC_FLAG', 'MANNED_24_HR_FL'], 'headers': ['COMPLEX_ID_NUM', 'STRUCTURE_NUMBER', 'REMOVAL_DISPOSITION']}, {'member': 'PlatStrucRawData/mv_platstruc_rightofways.txt', 'required_matched': 0, 'required_total': 12, 'missing': ['COMPLEX_ID_NUM', 'STRUCTURE_NUMBER', 'STRUC_TYPE_CODE', 'INSTALL_DATE', 'REMOVAL_DATE', 'WATER_DEPTH', 'AREA_CODE', 'DISTRICT_CODE', 'LATITUDE', 'LONGITUDE', 'MAJ_STRUC_FLAG', 'MANNED_24_HR_FL'], 'headers': ['SN_ROW', 'ROW_NUMBER', 'ROW_STATUS_CD', 'BUS_ASC_NAME']}, {'member': 'PlatStrucRawData/mv_platstruc_ruers.txt', 'required_matched': 0, 'required_total': 12, 'missing': ['COMPLEX_ID_NUM', 'STRUCTURE_NUMBER', 'STRUC_TYPE_CODE', 'INSTALL_DATE', 'REMOVAL_DATE', 'WATER_DEPTH', 'AREA_CODE', 'DISTRICT_CODE', 'LATITUDE', 'LONGITUDE', 'MAJ_STRUC_FLAG', 'MANNED_24_HR_FL'], 'headers': ['SN_RUE', 'RUE_NUMBER', 'TEMP', 'BUS_ASC_NAME']}, {'member': 'PlatStrucRawData/mv_platstruc_structures.txt', 'required_matched': 12, 'required_total': 12, 'missing': [], 'headers': ['AREA_CODE', 'BLOCK_NUMBER', 'FIELD_NAME_CODE', 'STRUCTURE_NAME', 'STRUCTURE_NUMBER', 'STRUC_TYPE_CODE', 'BUS_ASC_NAME', 'COMPLEX_ID_NUM', 'MAJ_STRUC_FLAG', 'INSTALL_DATE', 'REMOVAL_DATE', 'DISTRICT_CODE', 'HELIPORT_FLAG', 'LEASE_NUMBER', 'WATER_DEPTH', 'LATITUDE', 'LONGITUDE', 'NAD_YEAR_CD', 'PROJ_CODE', 'PTFRM_X_LOCATION', 'PTFRM_Y_LOCATION', 'SURF_N_S_DIST', 'SURF_N_S_CODE', 'SURF_E_W_DIST', 'SURF_E_W_CODE', 'ATTENDED_8_HR_FL', 'MANNED_24_HR_FL', 'STE_CLRNCE_DATE']}]",
+      "passed": true
+    },
+    {
+      "check": "Label source INC rows were located in an archive member exposing issue date and complex identifier",
+      "observed": "source Platform archive INC view; selected member PlatStrucRawData/mv_platstruc_platformincs.txt; observed headers ['ID_NUMBER', 'INC_NUMBER', 'INC_ENFRC_CODE', 'STRUCTURE_NUMBER', 'STRUCTURE_NAME', 'MMS_COMPANY_NUM', 'COMPANY_NAME', 'INC_ISSUE_DATE', 'INSP_DATE']; row count 110524; complex overlap 4886; all candidates [{'source': 'Platform archive INC view', 'member': 'PlatStrucRawData/mv_platstruc_platformincs.txt', 'rows': 110524, 'overlap': 4886}]; selection errors [\"Field check failed for INC extract archive. Selected archive member: INCSRawData/mv_incs_inspections_gulf.txt. Missing logical names: ['INC_ISSUE_DATE']. Observed headers: ['INSP_END_DATE', 'BUS_ASC_NAME', 'ID_NUMBER', 'INCCOUNT', 'MMS_COMPANY_NUM']. Members examined: [{'member': 'INCSRawData/mv_incs_by_oper.txt', 'required_matched': 1, 'required_total': 2, 'missing': ['ID_NUMBER'], 'headers': ['INC_DATE', 'REGION', 'BUS_ASC_CODE', 'BUS_ASC_NAME', 'WARNING_INCS', 'COMP_SHUTIN_INCS', 'FAC_SHUTIN_INCS']}, {'member': 'INCSRawData/mv_incs_fac_shutins_alaska.txt', 'required_matched': 1, 'required_total': 2, 'missing': ['ID_NUMBER'], 'headers': ['INCCOUNT', 'INC_ISSUE_DATE', 'BUS_ASC_NAME', 'MMS_COMPANY_NUM']}, {'member': 'INCSRawData/mv_incs_fac_shutins_gulf.txt', 'required_matched': 1, 'required_total': 2, 'missing': ['ID_NUMBER'], 'headers': ['INCCOUNT', 'INC_ISSUE_DATE', 'BUS_ASC_NAME', 'MMS_COMPANY_NUM']}, {'member': 'INCSRawData/mv_incs_fac_shutins_pacific.txt', 'required_matched': 1, 'required_total': 2, 'missing': ['ID_NUMBER'], 'headers': ['INCCOUNT', 'INC_ISSUE_DATE', 'BUS_ASC_NAME', 'MMS_COMPANY_NUM']}, {'member': 'INCSRawData/mv_incs_inspections_alaska.txt', 'required_matc...\"]",
+      "expected": "a member whose identifier matches platform complex identifiers with positive overlap",
+      "passed": true
+    },
+    {
+      "check": "INC extract has usable dated rows with complex identifiers",
+      "observed": "raw rows 110524; usable rows 110524; rows without identifier 0; dated rows referencing modelled complexes outside the enforcement era 0",
+      "expected": "positive usable count, identifiable rows, and no modelled complex with an unplaceable issue date",
+      "passed": true
+    },
+    {
+      "check": "INC identifier overlaps Platform complex identifier",
+      "observed": "platform distinct identifiers 6180; INC distinct identifiers 4891; matched 4886; INC-only identifiers 5; selected member PlatStrucRawData/mv_platstruc_platformincs.txt; observed INC headers ['ID_NUMBER', 'INC_NUMBER', 'INC_ENFRC_CODE', 'STRUCTURE_NUMBER', 'STRUCTURE_NAME', 'MMS_COMPANY_NUM', 'COMPANY_NAME', 'INC_ISSUE_DATE', 'INSP_DATE']; observed platform headers ['AREA_CODE', 'BLOCK_NUMBER', 'FIELD_NAME_CODE', 'STRUCTURE_NAME', 'STRUCTURE_NUMBER', 'STRUC_TYPE_CODE', 'BUS_ASC_NAME', 'COMPLEX_ID_NUM', 'MAJ_STRUC_FLAG', 'INSTALL_DATE', 'REMOVAL_DATE', 'DISTRICT_CODE', 'HELIPORT_FLAG', 'LEASE_NUMBER', 'WATER_DEPTH', 'LATITUDE', 'LONGITUDE', 'NAD_YEAR_CD', 'PROJ_CODE', 'PTFRM_X_LOCATION', 'PTFRM_Y_LOCATION', 'SURF_N_S_DIST', 'SURF_N_S_CODE', 'SURF_E_W_DIST', 'SURF_E_W_CODE', 'ATTENDED_8_HR_FL', 'MANNED_24_HR_FL', 'STE_CLRNCE_DATE']",
+      "expected": "positive overlap of the two identifier sets",
+      "passed": true
+    },
+    {
+      "check": "Platform population filter keeps platform structures with complex and water depth",
+      "observed": "raw rows 7091; rows with structure 7091; rows with depth 7091; rows with complex 7091; kept rows 7091; selected member PlatStrucRawData/mv_platstruc_structures.txt",
+      "expected": "positive kept count after requiring non-null structure number, water depth and complex identifier",
+      "passed": true
+    },
+    {
+      "check": "Decision instants follow the frozen cohort-year hash with an in-year day offset",
+      "observed": "rows constructed 1918; instants outside their assigned cohort year 0",
+      "expected": "zero instants outside the CRC32-assigned cohort year",
+      "passed": true
+    },
+    {
+      "check": "All three split files have identical declared columns with the exact target header",
+      "observed": "train columns ['complex_id', 'decision_date', 'water_depth_ft', 'age_years_oldest', 'n_structures_present', 'struc_type_codes', 'area_code', 'district_code', 'latitude_longitude', 'prior_inc_12m', 'prior_inc_36m', 'prior_inc_total', 'days_since_last_inc', 'major_structure_flag', 'manned_24h_flag', 'inc_next_12m']",
+      "expected": "columns ['complex_id', 'decision_date', 'water_depth_ft', 'age_years_oldest', 'n_structures_present', 'struc_type_codes', 'area_code', 'district_code', 'latitude_longitude', 'prior_inc_12m', 'prior_inc_36m', 'prior_inc_total', 'days_since_last_inc', 'major_structure_flag', 'manned_24h_flag', 'inc_next_12m']",
+      "passed": true
+    },
+    {
+      "check": "Frozen chronological split windows are nonempty and exhaustive",
+      "observed": "train 1045; eval 492; holdout 381; outside 0",
+      "expected": "positive row counts in all splits and zero rows outside 2011-2021 cohorts",
+      "passed": true
+    },
+    {
+      "check": "Target is binary and has no missing labels",
+      "observed": "values [0, 1]; nulls 0",
+      "expected": "values subset of 0 and 1 with zero nulls",
+      "passed": true
+    },
+    {
+      "check": "Every frozen split contains both target classes",
+      "observed": "{'train': {'0': 680, '1': 365}, 'eval': {'0': 359, '1': 133}, 'holdout': {'0': 275, '1': 106}}",
+      "expected": "at least one negative and one positive in each split",
+      "passed": true
+    },
+    {
+      "check": "Eval and holdout positives span at least twenty distinct decision days",
+      "observed": "{'train': {'positives': 365, 'distinct_decision_days': 330}, 'eval': {'positives': 133, 'distinct_decision_days': 124}, 'holdout': {'positives': 106, 'distinct_decision_days': 97}}",
+      "expected": "each of eval and holdout has at least 30 positives over at least 20 distinct day-keyed decision instants; train reported for context",
+      "passed": true
+    },
+    {
+      "check": "Split rows fall inside the frozen half-open decision windows",
+      "observed": "{'train': {'min': '2011-01-01T00:00:00.000', 'max': '2015-12-24T00:00:00.000'}, 'eval': {'min': '2016-01-02T00:00:00.000', 'max': '2018-12-29T00:00:00.000'}, 'holdout': {'min': '2019-01-06T00:00:00.000', 'max': '2021-12-31T00:00:00.000'}}",
+      "expected": "train in 2011-01-01 to 2016-01-01, eval in 2016-01-01 to 2019-01-01, holdout in 2019-01-01 to 2022-01-01, all start-inclusive end-exclusive",
+      "passed": true
+    },
+    {
+      "check": "Complex identifiers are unique across the constructed table",
+      "observed": "duplicate identifiers 0",
+      "expected": "zero duplicates",
+      "passed": true
+    },
+    {
+      "check": "Rows are sorted deterministically by decision date then complex identifier",
+      "observed": "first row 2011-01-01T00:00:00.000 26071; last row 2021-12-31T00:00:00.000 2557",
+      "expected": "ascending decision date and complex identifier",
+      "passed": true
+    },
+    {
+      "check": "All forward label windows close before the source snapshot date",
+      "observed": "latest label window end 2022-12-31; snapshot 2026-11-29",
+      "expected": "latest label window end not after the snapshot",
+      "passed": true
+    },
+    {
+      "check": "Every declared feature column has parsed coverage",
+      "observed": "water_depth_ft: 1918; age_years_oldest: 1918; n_structures_present: 1918; struc_type_codes: 1918; area_code: 1918; district_code: 1918; latitude_longitude: 1918; prior_inc_12m: 1918; prior_inc_36m: 1918; prior_inc_total: 1918; days_since_last_inc: 1918; major_structure_flag: 1918; manned_24h_flag: 1916",
+      "expected": "each declared feature has at least one non-null value",
+      "passed": true
+    },
+    {
+      "check": "Water depth feature frame and unit",
+      "observed": "minimum 9.0; maximum 8300.0; parsed from the platform water depth field without conversion",
+      "expected": "nonnegative numeric feet with positive maximum",
+      "kind": "unit",
+      "passed": true
+    },
+    {
+      "check": "Oldest-structure age feature frame and unit",
+      "observed": "minimum 0.008; maximum 69.949; years from the platform install date using 365.25 days",
+      "expected": "nonnegative years below 250",
+      "kind": "unit",
+      "passed": true
+    },
+    {
+      "check": "Days since last INC feature frame and cap",
+      "observed": "minimum 1; maximum 3650; cap 3650",
+      "expected": "integer days between 0 and the declared 3650 cap inclusive",
+      "kind": "unit",
+      "passed": true
+    }
+  ]
+}

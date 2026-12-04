@@ -1,0 +1,52 @@
+{
+  "name": "bsee-offshore-complex-inc",
+  "description": "Will a U.S. offshore oil and gas complex be cited for at least one Incident of Non-Compliance (INC) in the 12 months after a fixed decision date?",
+  "target": "inc_next_12m",
+  "positive_label": 1,
+  "id_columns": [
+    "complex_id"
+  ],
+  "columns": [
+    "complex_id",
+    "decision_date",
+    "water_depth_ft",
+    "age_years_oldest",
+    "n_structures_present",
+    "struc_type_codes",
+    "area_code",
+    "district_code",
+    "latitude_longitude",
+    "prior_inc_12m",
+    "prior_inc_36m",
+    "prior_inc_total",
+    "days_since_last_inc",
+    "major_structure_flag",
+    "manned_24h_flag",
+    "inc_next_12m"
+  ],
+  "rows": {
+    "train": 1045,
+    "eval": 492,
+    "holdout": 381
+  },
+  "positive_rate": {
+    "train": 0.3492822966507177,
+    "eval": 0.2703252032520325,
+    "holdout": 0.2782152230971129
+  },
+  "split": {
+    "eval": {
+      "end": "2019-01-01T00:00:00.000",
+      "start": "2016-01-01T00:00:00.000"
+    },
+    "holdout": {
+      "end": "2022-01-01T00:00:00.000",
+      "start": "2019-01-01T00:00:00.000"
+    },
+    "train": {
+      "end": "2016-01-01T00:00:00.000",
+      "start": "2011-01-01T00:00:00.000"
+    }
+  },
+  "split_description": "Frozen chronological boundaries on the decision instant: train = cohort years 2011-2015, eval = 2016-2018, holdout = 2019-2021. Cohort membership is fixed before outcomes are inspected by year = 2011 + (zlib.crc32(str(COMPLEX_ID_NUM).encode()) % 11). Each complex appears once and every feature uses only records dated before its decision instant, so no embargo or gap is required."
+}

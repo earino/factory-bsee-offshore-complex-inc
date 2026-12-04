@@ -1,0 +1,416 @@
+{
+  "schema": "factory-1",
+  "dataset": "bsee-offshore-complex-inc",
+  "version": "v-2e9876ad45fa36c0",
+  "artifact_version": "b28a86a7321c8ab616debb018b50a5884de01118bdf7a83c950f4228e97ecbce",
+  "assets": {
+    "LICENSE-EVIDENCE.json": {
+      "sha256": "23f7a8c7b54de315a940b4293ea474a4fa3f5a573201311e44e5f3e917c182ee",
+      "bytes": 654,
+      "asset_name": "LICENSE-EVIDENCE.json"
+    },
+    "LICENSE.md": {
+      "sha256": "11b6320017319ef3a1754cbc3dbd70c2b66bdece5207633dd8316ddae71eb6cb",
+      "bytes": 1015,
+      "asset_name": "LICENSE.md"
+    },
+    "README.md": {
+      "sha256": "2d493e1910a12ea0d3ebbbc45550c9a96fe25b0ad7a17e3930504c49ffc3df66",
+      "bytes": 5973,
+      "asset_name": "README.md"
+    },
+    "SOURCES.json": {
+      "sha256": "ce95646b6d1a060cfbaf7ee2f84d203229369c5096d61a97f07e05e8953cd3a8",
+      "bytes": 1147,
+      "asset_name": "SOURCES.json"
+    },
+    "evaluation.json": {
+      "sha256": "7c0bf9332bbe10bf519b432ce4dcc0d21bf43b420e86c29e20e86b215f6f29fe",
+      "bytes": 3050,
+      "asset_name": "evaluation.json"
+    },
+    "extract/meta.json": {
+      "sha256": "564d8447735a9579fbfbe723ac933f3277f267bbddcc43d6f80739c76c451f3f",
+      "bytes": 1614,
+      "asset_name": "extract__meta.json"
+    },
+    "extract/private/holdout.csv": {
+      "sha256": "fe1b776de3534968e86fc228dfc1c8c2fbd73942cd81538ab7a029c7ac30a0fe",
+      "bytes": 37533,
+      "asset_name": "extract__private__holdout.csv"
+    },
+    "extract/public/eval.csv": {
+      "sha256": "7136bed546111573532f538426940c536dbde3009c7c9d55d9055be39867362b",
+      "bytes": 48252,
+      "asset_name": "extract__public__eval.csv"
+    },
+    "extract/public/train.csv": {
+      "sha256": "98b7a31bb72c8c552a056ab47ad8ee0d80f171d76a280c68f9385d17e0aa4afb",
+      "bytes": 101946,
+      "asset_name": "extract__public__train.csv"
+    },
+    "extract/quality.json": {
+      "sha256": "195e93c762e91c43f754092d369252142f5b9a2a5353820a2f2aec483081f1aa",
+      "bytes": 23223,
+      "asset_name": "extract__quality.json"
+    },
+    "get_dataset.py": {
+      "sha256": "fad89222d50f9d9709225c34909be74c591df409c08b8b5951eba9d3cadfdd48",
+      "bytes": 3680,
+      "asset_name": "get_dataset.py"
+    },
+    "qualification.json": {
+      "sha256": "2fc36980b34b716f1adb5bdd4902872eaf0a08fb93fe2441a24203fcd829929d",
+      "bytes": 19912,
+      "asset_name": "qualification.json"
+    },
+    "reproduction/LICENSE-CC0-1.0.txt": {
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048,
+      "asset_name": "reproduction__LICENSE-CC0-1.0.txt"
+    },
+    "reproduction/LICENSE-MIT.txt": {
+      "sha256": "56b932ff064e5da113ae10175c8546325f64f26e1ece71683ffcbf8b2304fe1c",
+      "bytes": 1124,
+      "asset_name": "reproduction__LICENSE-MIT.txt"
+    },
+    "reproduction/artifact_scrub.py": {
+      "sha256": "8c663253e691a7b8751f9c853b40a3752a833360caafb1ea8e8f534e64af4b68",
+      "bytes": 11369,
+      "asset_name": "reproduction__artifact_scrub.py"
+    },
+    "reproduction/build.py": {
+      "sha256": "c04d6c182d3915bfec74ed64b86e575b96059cd78f39cfa59036c041b4da01e0",
+      "bytes": 31516,
+      "asset_name": "reproduction__build.py"
+    },
+    "reproduction/construction.json": {
+      "sha256": "7c40fa82a7edee715cda30406e23d1d4d8b99dcc4725e1f63105ae7122f105d4",
+      "bytes": 22913,
+      "asset_name": "reproduction__construction.json"
+    },
+    "reproduction/dataset_package.py": {
+      "sha256": "c2364defe58dcc99322be59a1bb04894ce00e823ce37afeb37bc31012f744327",
+      "bytes": 7927,
+      "asset_name": "reproduction__dataset_package.py"
+    },
+    "reproduction/dataset_run.py": {
+      "sha256": "8085fae14d6e93b852e692e18c1ef72113a3601f48f78901b6d1ae6db278de57",
+      "bytes": 12381,
+      "asset_name": "reproduction__dataset_run.py"
+    },
+    "reproduction/get_dataset.py": {
+      "sha256": "fad89222d50f9d9709225c34909be74c591df409c08b8b5951eba9d3cadfdd48",
+      "bytes": 3680,
+      "asset_name": "reproduction__get_dataset.py"
+    },
+    "reproduction/leakage_battery.py": {
+      "sha256": "adbf7ee0aca0012b78cc1f1e4aeb968a23717cae30f66a02e080215e75f830e3",
+      "bytes": 17379,
+      "asset_name": "reproduction__leakage_battery.py"
+    },
+    "reproduction/provenance.json": {
+      "sha256": "01c9162b6b79586b64c15d6385b33f92573c53544348e4c367184effdb0fffb0",
+      "bytes": 573,
+      "asset_name": "reproduction__provenance.json"
+    },
+    "reproduction/qualify_dataset.py": {
+      "sha256": "bff6d43d0904182e2612c32bab702e41addbf389904a236c209e78be39e37a6b",
+      "bytes": 66067,
+      "asset_name": "reproduction__qualify_dataset.py"
+    },
+    "reproduction/recovery_recipes.py": {
+      "sha256": "f64c542fcda232169c95ace17421b45275194b934938c0ea4c9b68e6f844ad0e",
+      "bytes": 17609,
+      "asset_name": "reproduction__recovery_recipes.py"
+    },
+    "reproduction/requirements.txt": {
+      "sha256": "5c72f3268174d20364624f76680e189c408a05dba2e7b8cfe12d077b3865e7f0",
+      "bytes": 160,
+      "asset_name": "reproduction__requirements.txt"
+    },
+    "reproduction/source.json": {
+      "sha256": "104acdf38b3f99b5031acc59f07cd04968b0a86f4ce65dd8722a6eb72e2f94b9",
+      "bytes": 17401,
+      "asset_name": "reproduction__source.json"
+    },
+    "reproduction/source_io.py": {
+      "sha256": "0c60eed4968cd342148efbaac7e4fa98f00708d8e6c14c0929928687b9af1ea3",
+      "bytes": 5607,
+      "asset_name": "reproduction__source_io.py"
+    },
+    "reproduction/train.py": {
+      "sha256": "a3c6bcf13735bc85c52129ded68f839090dffdc266ebc3810dc61b2e6ea5e7e8",
+      "bytes": 2500,
+      "asset_name": "reproduction__train.py"
+    },
+    "reproduction/validate.py": {
+      "sha256": "b597e7f84fed614e64b4a86fbecbd6ec0145916a24d0d221a796586976418e7b",
+      "bytes": 1277,
+      "asset_name": "reproduction__validate.py"
+    },
+    "reproduction/validate.sh": {
+      "sha256": "3f06ca48f11c2e05d331b4d8394284925de660c1d4b086d2f8243959e83b7e6d",
+      "bytes": 482,
+      "asset_name": "reproduction__validate.sh"
+    },
+    "source-checks.json": {
+      "sha256": "729d0de835b466e8c3ef99d746e418977ee2e2f88502f5d419a099fe2f3697aa",
+      "bytes": 13888,
+      "asset_name": "source-checks.json"
+    },
+    "source-snapshot.tar.gz": {
+      "sha256": "431a79cabb6269130a1d847d2bfa74080bfcc02e6e8c21dd4bad251d32574a40",
+      "bytes": 6889907,
+      "asset_name": "source-snapshot.tar.gz"
+    },
+    "verify_dataset.py": {
+      "sha256": "f4a4bb7f565cdbd075c520621f881876b491eaed91a5e6e70afb31e4753f9834",
+      "bytes": 1276,
+      "asset_name": "verify_dataset.py"
+    }
+  },
+  "source": {
+    "attribution": "U.S. Bureau of Safety and Environmental Enforcement (BSEE), U.S. Department of the Interior. Use of appropriate byline/photo/image credit is requested.",
+    "citation": "",
+    "documentation_url": "https://www.data.bsee.gov/Platform/PlatformStructures/FieldDefinitions.aspx",
+    "license": "U.S. Government public information; not subject to copyright under 17 U.S.C. \u00a7 105",
+    "publisher": "U.S. Bureau of Safety and Environmental Enforcement (BSEE), U.S. Department of the Interior",
+    "redistribution": true,
+    "terms_excerpt": "Information presented on this website is considered public information and may be distributed or copied.",
+    "terms_url": "https://www.bsee.gov/bsee.gov/privacy-disclaimer",
+    "urls": [
+      "https://www.data.bsee.gov/Platform/Files/PlatStrucRawData.zip",
+      "https://www.data.bsee.gov/Company/Files/INCSRawData.zip"
+    ]
+  },
+  "task": {
+    "decision_user": "BSEE district inspection planners ranking offshore complexes for a limited inspection schedule; operator HSE teams prioritizing self-audit.",
+    "features": [
+      {
+        "availability": "Documented platform siting attribute recorded at installation; current extract values are treated as reflecting the decision instant.",
+        "evidence_url": "https://www.data.bsee.gov/Platform/PlatformStructures/FieldDefinitions.aspx",
+        "meaning": "Maximum WATER_DEPTH in feet among platform structures present at the decision instant; missing when no present platform depth is parseable.",
+        "name": "water_depth_ft"
+      },
+      {
+        "availability": "Derived from documented INSTALL_DATE values; current-vintage install and removal records are assumed to reconstruct historical presence at the assigned day.",
+        "evidence_url": "https://www.data.bsee.gov/Platform/PlatformStructures/FieldDefinitions.aspx",
+        "meaning": "Years from the earliest INSTALL_DATE among present structures to decision_date, using 365.25 days per year.",
+        "name": "age_years_oldest"
+      },
+      {
+        "availability": "Derived from INSTALL_DATE and REMOVAL_DATE; current-vintage dates are assumed to reflect which structures were present at the decision instant.",
+        "evidence_url": "https://www.data.bsee.gov/Platform/PlatformStructures/FieldDefinitions.aspx",
+        "meaning": "Count of distinct STRUCTURE_NUMBER values among platform structures present at decision_date.",
+        "name": "n_structures_present"
+      },
+      {
+        "availability": "Documented categorical attribute; codes are kept as strings without decoding and values are current-vintage.",
+        "evidence_url": "https://www.data.bsee.gov/Platform/PlatformStructures/FieldDefinitions.aspx",
+        "meaning": "Sorted distinct STRUC_TYPE_CODE values for present structures joined by a vertical bar; missing if none.",
+        "name": "struc_type_codes"
+      },
+      {
+        "availability": "Documented planning-area attribute; current extract value is treated as fixed.",
+        "evidence_url": "https://www.data.bsee.gov/Platform/PlatformStructures/FieldDefinitions.aspx",
+        "meaning": "Lexicographically first non-empty AREA_CODE among present structures.",
+        "name": "area_code"
+      },
+      {
+        "availability": "Administrative assignment in the current extract; it may be reassigned and is not guaranteed to match the decision instant.",
+        "evidence_url": "https://www.data.bsee.gov/Platform/PlatformStructures/FieldDefinitions.aspx",
+        "meaning": "Lexicographically first non-empty DISTRICT_CODE among present structures.",
+        "name": "district_code"
+      },
+      {
+        "availability": "Documented surface coordinates; current-vintage centroid values are assumed to reflect the site.",
+        "evidence_url": "https://www.data.bsee.gov/Platform/PlatformStructures/FieldDefinitions.aspx",
+        "meaning": "Centroid of present-structure LATITUDE and LONGITUDE values formatted as latitude,longitude with six decimal places; missing if either coordinate is unavailable.",
+        "name": "latitude_longitude"
+      },
+      {
+        "availability": "Derived from dated INC rows strictly before the decision instant; INC coverage and inspection exposure are not fully verified.",
+        "evidence_url": "https://www.data.bsee.gov/Platform/PlatformStructures/FieldDefinitions.aspx?page=platincs",
+        "meaning": "Count of INC records for the complex with INC_ISSUE_DATE in the 365 days before decision_date.",
+        "name": "prior_inc_12m"
+      },
+      {
+        "availability": "Derived from dated INC rows strictly before the decision instant; INC coverage and inspection exposure are not fully verified.",
+        "evidence_url": "https://www.data.bsee.gov/Platform/PlatformStructures/FieldDefinitions.aspx?page=platincs",
+        "meaning": "Count of INC records for the complex with INC_ISSUE_DATE in the 1095 days before decision_date.",
+        "name": "prior_inc_36m"
+      },
+      {
+        "availability": "Derived from all dated INC rows strictly before the decision instant; coverage before the late 1980s is undocumented.",
+        "evidence_url": "https://www.data.bsee.gov/Platform/PlatformStructures/FieldDefinitions.aspx?page=platincs",
+        "meaning": "Count of all INC records for the complex with INC_ISSUE_DATE strictly before decision_date.",
+        "name": "prior_inc_total"
+      },
+      {
+        "availability": "Derived from the latest dated INC row strictly before the decision instant; coverage and inspection exposure are not fully verified.",
+        "evidence_url": "https://www.data.bsee.gov/Platform/PlatformStructures/FieldDefinitions.aspx?page=platincs",
+        "meaning": "Days from the latest pre-decision INC_ISSUE_DATE to decision_date, capped at 3650; 3650 when no prior INC is recorded.",
+        "name": "days_since_last_inc"
+      },
+      {
+        "availability": "Current-vintage flag; used as a sensitivity feature, not a historical operational status.",
+        "evidence_url": "https://www.data.bsee.gov/Platform/PlatformStructures/FieldDefinitions.aspx",
+        "meaning": "1 if any present structure has MAJ_STRUC_FLAG equal to Y, 0 if flags are present but none are Y, missing if no flag is parseable.",
+        "name": "major_structure_flag"
+      },
+      {
+        "availability": "Current-vintage flag; used as a sensitivity feature, not a historical operational status.",
+        "evidence_url": "https://www.data.bsee.gov/Platform/PlatformStructures/FieldDefinitions.aspx",
+        "meaning": "1 if any present structure has MANNED_24_HR_FL equal to Y, 0 if flags are present but none are Y, missing if no flag is parseable.",
+        "name": "manned_24h_flag"
+      }
+    ],
+    "outcome_horizon": "365 days from the decision instant.",
+    "population": "One row per complex in the BSEE Platform Structures extract whose frozen CRC32 hash assigns it to cohort year 2011-2021 and to a day offset 0-364 within that year, and that has at least one platform structure with non-null STRUCTURE_NUMBER and WATER_DEPTH, INSTALL_DATE on or before 00:00 UTC on the assigned day, and REMOVAL_DATE null or on or after that instant. Complexes with no present platform structure at their assigned instant are excluded, not reassigned; each complex contributes at most once.",
+    "prediction_time": "00:00 UTC on the hash-assigned calendar day within the complex's cohort year (1 January plus a salted CRC32-derived 0-364 day offset); only records dated strictly before that instant are used for features.",
+    "question": "Will a U.S. offshore oil and gas complex be cited for at least one Incident of Non-Compliance (INC) in the 12 months after a fixed decision date?",
+    "simple_references": "Majority class (no INC); prior 12-month INC persistence; training-window cohort base rate; water-depth band and structure-type controls.",
+    "split_policy": "Frozen chronological boundaries on the decision instant: train = cohort years 2011-2015, eval = 2016-2018, holdout = 2019-2021. Cohort membership is fixed before outcomes are inspected by year = 2011 + (zlib.crc32(str(COMPLEX_ID_NUM).encode()) % 11). Each complex appears once and every feature uses only records dated before its decision instant, so no embargo or gap is required.",
+    "target": "1 if any INC record whose ID_NUMBER equals the complex's COMPLEX_ID_NUM has INC_ISSUE_DATE on or after the decision instant and before decision instant + 365 days; 0 otherwise.",
+    "usefulness": "The published platform INCS field is a lifetime total and is excluded. The task reconstructs dated enforcement history, collapses structures to complexes, and predicts a forward citation, making it a risk-ranking problem for allocating scarce inspections rather than a copied status field."
+  },
+  "rows": {
+    "train": 1045,
+    "eval": 492,
+    "holdout": 381
+  },
+  "evaluation_contract": {
+    "access": "isolated_rows",
+    "cross_row_audit": {
+      "auxiliary_files_review": "Only public/train.csv, public/eval.csv and private/holdout.csv are shipped; no answer scaffold or fixture label file is written.",
+      "probes": [],
+      "rationale": "Each row is a single complex at its own hash-assigned decision instant; scoring one row does not require another row's label or future data."
+    },
+    "feature_evidence": {
+      "age_years_oldest": {
+        "availability": "Derived from documented INSTALL_DATE values; current-vintage install and removal records are assumed to reconstruct historical presence at the assigned day.",
+        "source": "https://www.data.bsee.gov/Platform/PlatformStructures/FieldDefinitions.aspx",
+        "status": "assumed"
+      },
+      "area_code": {
+        "availability": "Documented planning-area attribute; current extract value is treated as fixed.",
+        "source": "https://www.data.bsee.gov/Platform/PlatformStructures/FieldDefinitions.aspx",
+        "status": "verified"
+      },
+      "complex_id": {
+        "availability": "Complex identifier in the BSEE Platform Structures extract; used as the stable row ID and join key to INCS ID_NUMBER.",
+        "source": "https://www.data.bsee.gov/Platform/PlatformStructures/FieldDefinitions.aspx",
+        "status": "verified"
+      },
+      "days_since_last_inc": {
+        "availability": "Derived from the latest dated INC row strictly before the decision instant; coverage and inspection exposure are not fully verified.",
+        "source": "https://www.data.bsee.gov/Platform/PlatformStructures/FieldDefinitions.aspx?page=platincs",
+        "status": "assumed"
+      },
+      "decision_date": {
+        "availability": "Constructed as 00:00 UTC on 1 January plus a salted CRC32 day offset 0-364 within the hash-assigned cohort year; not a source column.",
+        "source": "Frozen cohort rule in the task descriptor and the BSEE COMPLEX_ID_NUM field definition",
+        "status": "assumed"
+      },
+      "district_code": {
+        "availability": "Administrative assignment in the current extract; it may be reassigned and is not guaranteed to match the decision instant.",
+        "source": "https://www.data.bsee.gov/Platform/PlatformStructures/FieldDefinitions.aspx",
+        "status": "assumed"
+      },
+      "latitude_longitude": {
+        "availability": "Documented surface coordinates; current-vintage centroid values are assumed to reflect the site.",
+        "source": "https://www.data.bsee.gov/Platform/PlatformStructures/FieldDefinitions.aspx",
+        "status": "verified"
+      },
+      "major_structure_flag": {
+        "availability": "Current-vintage flag; used as a sensitivity feature, not a historical operational status.",
+        "source": "https://www.data.bsee.gov/Platform/PlatformStructures/FieldDefinitions.aspx",
+        "status": "assumed"
+      },
+      "manned_24h_flag": {
+        "availability": "Current-vintage flag; used as a sensitivity feature, not a historical operational status.",
+        "source": "https://www.data.bsee.gov/Platform/PlatformStructures/FieldDefinitions.aspx",
+        "status": "assumed"
+      },
+      "n_structures_present": {
+        "availability": "Derived from INSTALL_DATE and REMOVAL_DATE; current-vintage dates are assumed to reflect which structures were present at the decision instant.",
+        "source": "https://www.data.bsee.gov/Platform/PlatformStructures/FieldDefinitions.aspx",
+        "status": "assumed"
+      },
+      "prior_inc_12m": {
+        "availability": "Derived from dated INC rows strictly before the decision instant; INC coverage and inspection exposure are not fully verified.",
+        "source": "https://www.data.bsee.gov/Platform/PlatformStructures/FieldDefinitions.aspx?page=platincs",
+        "status": "assumed"
+      },
+      "prior_inc_36m": {
+        "availability": "Derived from dated INC rows strictly before the decision instant; INC coverage and inspection exposure are not fully verified.",
+        "source": "https://www.data.bsee.gov/Platform/PlatformStructures/FieldDefinitions.aspx?page=platincs",
+        "status": "assumed"
+      },
+      "prior_inc_total": {
+        "availability": "Derived from all dated INC rows strictly before the decision instant; coverage before the late 1980s is undocumented.",
+        "source": "https://www.data.bsee.gov/Platform/PlatformStructures/FieldDefinitions.aspx?page=platincs",
+        "status": "assumed"
+      },
+      "struc_type_codes": {
+        "availability": "Documented categorical attribute; codes are kept as strings without decoding and values are current-vintage.",
+        "source": "https://www.data.bsee.gov/Platform/PlatformStructures/FieldDefinitions.aspx",
+        "status": "verified"
+      },
+      "water_depth_ft": {
+        "availability": "Documented platform siting attribute recorded at installation; current extract values are treated as reflecting the decision instant.",
+        "source": "https://www.data.bsee.gov/Platform/PlatformStructures/FieldDefinitions.aspx",
+        "status": "verified"
+      }
+    },
+    "limitations": [
+      "Current-vintage snapshot; platform attributes, flags and district assignments may reflect post-decision changes, and no full-row historical availability ledger is available.",
+      "The decision day inside the cohort year is a deterministic salted CRC32 offset chosen before any outcome is inspected; it is a construction device to avoid single-day cohort clustering, not a BSEE publication or event date.",
+      "INCs are conditioned on BSEE inspection scheduling; the published INC extract contains no zero-INC inspection records, so labels mix violation risk with inspection exposure.",
+      "The platform INCS total excludes rescinded citations, but the raw INC extract has no documented rescission flag and may include later-rescinded records.",
+      "Removal dates and lifetime INCS totals are not features; removal dates are used only to test presence at the decision instant, which conditions the retained population on survival to that instant.",
+      "Complex-level attribution cannot recover INCs recorded against a lease or pipeline segment without a complex identifier.",
+      "Enforcement policy and inspection intensity changed after the 2010 Deepwater Horizon spill; chronological splits test drift but base rates are not stationary.",
+      "Company and operator identifiers are excluded because they are current-vintage and entity-linked.",
+      "Scope is U.S. federal Outer Continental Shelf and state-lease structures in the BSEE platform table; no foreign or non-BSEE facilities are covered.",
+      "The 365-day label windows from the latest assigned day all close well before the 2026-11-29 snapshot, but source coverage of late-period INCs is assumed rather than measured."
+    ],
+    "selection": {
+      "evidence": "Frozen chronological cohort rule with pre-decision feature cutoffs; the in-year decision day is derived from a salted CRC32 of the complex identifier before any outcome is used, and holdout was not used to choose features, thresholds or splits.",
+      "kind": "prediction_time"
+    },
+    "training_label_timing": "unverified",
+    "use": "retrospective_research",
+    "vintage": {
+      "evidence": "BSEE raw-data snapshot described in source evidence as last updated 2026-11-29; platform flags and attributes are current-vintage.",
+      "kind": "current_snapshot"
+    }
+  },
+  "limitations": [
+    "The extract is a current-vintage snapshot last updated 2026-11-29; platform attributes and flags such as MAJ_STRUC_FLAG, MANNED_24_HR_FL, HELPADORT and company name may reflect post-decision changes. This is retrospective research, not proof of historical operational availability.",
+    "INCs are enforcement events conditioned on BSEE inspection scheduling, and the published data contains no zero-INC inspection records, so the label mixes violation risk with inspection exposure.",
+    "The platform INCS field excludes rescinded INCs, but the documented INC field list has no rescission flag, so the raw INC file may include citations later rescinded.",
+    "Removal dates and the current INCS total are excluded from the features; using either would leak survival or the label. Removal dates are used only to test presence at the decision instant.",
+    "Company and operator identifiers are deliberately excluded from the features because they are current-vintage and entity-linked; pooling operator history across rows would let later cohorts absorb earlier cohorts' labels.",
+    "Complex-level attribution cannot recover INCs recorded against a lease or pipeline segment without a complex identifier.",
+    "Structures removed before their assigned cohort instant are excluded, which introduces survivorship relative to the full historical platform population.",
+    "Enforcement policy and inspection intensity changed after the 2010 Deepwater Horizon spill; the chronological split tests drift but the base rate is not stationary.",
+    "BSEE's disclaimer states the database derives from documents submitted by oil companies; the reuse claim covers BSEE's published tables and federally authored INC records, not any underlying proprietary operator submission.",
+    "Scope is the U.S. federal Outer Continental Shelf and state-lease structures in this table; no foreign or non-BSEE-regulated facilities are covered.",
+    "Current-vintage snapshot; platform attributes, flags and district assignments may reflect post-decision changes, and no full-row historical availability ledger is available.",
+    "The decision day inside the cohort year is a deterministic salted CRC32 offset chosen before any outcome is inspected; it is a construction device to avoid single-day cohort clustering, not a BSEE publication or event date.",
+    "INCs are conditioned on BSEE inspection scheduling; the published INC extract contains no zero-INC inspection records, so labels mix violation risk with inspection exposure.",
+    "The platform INCS total excludes rescinded citations, but the raw INC extract has no documented rescission flag and may include later-rescinded records.",
+    "Removal dates and lifetime INCS totals are not features; removal dates are used only to test presence at the decision instant, which conditions the retained population on survival to that instant.",
+    "Enforcement policy and inspection intensity changed after the 2010 Deepwater Horizon spill; chronological splits test drift but base rates are not stationary.",
+    "Company and operator identifiers are excluded because they are current-vintage and entity-linked.",
+    "Scope is U.S. federal Outer Continental Shelf and state-lease structures in the BSEE platform table; no foreign or non-BSEE facilities are covered.",
+    "The 365-day label windows from the latest assigned day all close well before the 2026-11-29 snapshot, but source coverage of late-period INCs is assumed rather than measured.",
+    "No uncertainty interval; observed differences do not establish universal headroom"
+  ],
+  "qualification": {
+    "gate_version": "1.6.1",
+    "ok": true
+  }
+}

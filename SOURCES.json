@@ -1,0 +1,30 @@
+{
+  "publisher-terms.snapshot": {
+    "url": "https://www.bsee.gov/bsee.gov/privacy-disclaimer",
+    "bytes": 42783,
+    "sha256": "aaf30e93f7e486f54512d0784add2ee5c28a4fe87ed0b7d7237792cb6e488299",
+    "retrieved_at_unix": 1796381199.448359,
+    "transport_attempts": 1
+  },
+  "publisher-documentation.snapshot": {
+    "url": "https://www.data.bsee.gov/Platform/PlatformStructures/FieldDefinitions.aspx",
+    "bytes": 72854,
+    "sha256": "05d19a3ea2f79036b6cbf84d14518c79fb7a0da61f08cc9f445fbc7ffba1f706",
+    "retrieved_at_unix": 1796381200.793268,
+    "transport_attempts": 1
+  },
+  "PlatStrucRawData.zip": {
+    "url": "https://www.data.bsee.gov/Platform/Files/PlatStrucRawData.zip",
+    "bytes": 1779484,
+    "sha256": "20e57c9c3041a7ced1284b571c37e6052ac947f574a33996833534441af44ac4",
+    "retrieved_at_unix": 1796381202.9803138,
+    "transport_attempts": 1
+  },
+  "INCSRawData.zip": {
+    "url": "https://www.data.bsee.gov/Company/Files/INCSRawData.zip",
+    "bytes": 5083123,
+    "sha256": "80b4a67fc48f716dd0da451e7fbdb991ff6b972386cb6a9023595eec1af8bbb8",
+    "retrieved_at_unix": 1796381205.0813277,
+    "transport_attempts": 1
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "terms_url": "https://www.bsee.gov/bsee.gov/privacy-disclaimer",
+  "terms_sha256": "aaf30e93f7e486f54512d0784add2ee5c28a4fe87ed0b7d7237792cb6e488299",
+  "documentation_url": "https://www.data.bsee.gov/Platform/PlatformStructures/FieldDefinitions.aspx",
+  "documentation_sha256": "05d19a3ea2f79036b6cbf84d14518c79fb7a0da61f08cc9f445fbc7ffba1f706",
+  "quoted_excerpt": "Information presented on this website is considered public information and may be distributed or copied.",
+  "excerpt_found": true,
+  "excerpt_match": "contiguous",
+  "scope": "Captured publisher bytes and quote presence; semantic applicability reviewed separately"
+}
